@@ -29,4 +29,4 @@ Summa artiklar: 2.207 kr
 * ESC https://hobbyking.com/en_us/hobbykingr-x-car-120a-brushless-car-esc-sensored-sensorless.html
 * Battery https://hobbyking.com/en_us/turnigy-nano-tech-shorty-4200mah-2s2p-65-130c-hardcase-lipo-pack-roar-approved.html
 
-Grand Total €133.23
+Grand Total €133.23 (1369kr)
