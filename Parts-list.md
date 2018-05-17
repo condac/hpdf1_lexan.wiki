@@ -14,7 +14,7 @@
 * radio https://www.autopartner.se/elektronik/sandare/futaba/3pv-rattradio-r203gf-2-4ghz
 * Batteriladdare https://www.autopartner.se/nyheter/isdt-q6-lite
 
-Summa artiklar: 2.212 kr
+Summa artiklar: utan radio och laddare 622,40 kr, Med radio och laddare: 2.212 kr
 
 ### Svensk handlare motor+esc+batteri
 * servo https://www.autopartner.se/elektronik/servon/hacker/hacker-servo-savox-sc-1252mg
