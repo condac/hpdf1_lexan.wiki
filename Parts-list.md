@@ -14,6 +14,14 @@
 * radio https://www.autopartner.se/elektronik/sandare/futaba/3pv-rattradio-r203gf-2-4ghz
 * Batteriladdare https://www.autopartner.se/nyheter/isdt-q6-lite
 
+Summa artiklar: 2.212 kr
+
+### Svensk handlare motor+esc+batteri
+* servo https://www.autopartner.se/elektronik/servon/hacker/hacker-servo-savox-sc-1252mg
+* motor+esc https://www.autopartner.se/raceshop/ackar/muchmore-impact-lcg-max-punch-fd2-4300mah-7-4
+* batteri https://www.autopartner.se/raceshop/racenyheter/speed-passion-reventon-stock-club-race-esc-v3
+
+Summa artiklar: 2.207 kr
 
 # Hobbyking
 * servo https://hobbyking.com/en_us/turnigy-1250tg-digital-1-10-scale-touring-car-buggy-steering-servo-46g-7kg-0-06sec.html
@@ -21,3 +29,4 @@
 * ESC https://hobbyking.com/en_us/hobbykingr-x-car-120a-brushless-car-esc-sensored-sensorless.html
 * Battery https://hobbyking.com/en_us/turnigy-nano-tech-shorty-4200mah-2s2p-65-130c-hardcase-lipo-pack-roar-approved.html
 
+Grand Total €133.23
