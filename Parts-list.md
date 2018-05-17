@@ -1,8 +1,19 @@
 # Shopping list Sweden
-
+## Nettorc.se
 * Kaross https://nettorc.com/sv/p/02bee1d7aeb245439aeca55a015f19d9/Kaross-X116-F1-1 
 * Däck fram https://nettorc.com/sv/p/72389f9d9242463f93caa7d200ba9673/Ride-F1-Front-Rubber-Slick-Tires-GR-Compound-61mm-Preglued-Asphalt
 * Däck bak https://nettorc.com/sv/p/3e58ce6e69ac4021b452a7d200bb2eac/Ride-F1-Rear-Rubber-Slick-Tires-GR-Compound-61mm-Preglued-Asphalt
+
+* radio https://nettorc.com/sv/p/180c18cfac904ab28674a60a013301fb/3PV-RattradioR203GF-24GHz-ST-FHSS
+
+## Autopartner.se
+* Kaross https://www.autopartner.se/raceshop/reservdelar/xray/x1-16/kaross-x1-16-f1-1
+* Däck fram https://www.autopartner.se/raceshop/racenyheter/ride-f1-front-rubber-slick-tires-gr-61mm-pre
+* Däck bak https://www.autopartner.se/raceshop/racenyheter/ride-f1-rear-rubber-slick-tires-gr-61mm-pregl
+
+* radio https://www.autopartner.se/elektronik/sandare/futaba/3pv-rattradio-r203gf-2-4ghz
+* Batteriladdare https://www.autopartner.se/nyheter/isdt-q6-lite
+
 
 # Hobbyking
 * servo https://hobbyking.com/en_us/turnigy-1250tg-digital-1-10-scale-touring-car-buggy-steering-servo-46g-7kg-0-06sec.html
