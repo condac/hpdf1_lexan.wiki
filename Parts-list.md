@@ -18,10 +18,11 @@ Summa artiklar: utan radio och laddare 622,40 kr, Med radio och laddare: 2.212 k
 
 ### Svensk handlare motor+esc+batteri
 * servo https://www.autopartner.se/elektronik/servon/hacker/hacker-servo-savox-sc-1252mg
-* motor+esc https://www.autopartner.se/raceshop/ackar/muchmore-impact-lcg-max-punch-fd2-4300mah-7-4
-* batteri https://www.autopartner.se/raceshop/racenyheter/speed-passion-reventon-stock-club-race-esc-v3
+* Motor https://www.autopartner.se/elektronik/motorer/hobbywing-motor-justock-3650sd-21-5t-g2
+* esc https://www.autopartner.se/elektronik/fartreglage/hobbywing/hobbywing-xerun-xr10-pro-stock-spec-v4-svart
+* batteri https://www.autopartner.se/raceshop/ackar/muchmore-impact-lcg-max-punch-fd2-4300mah-7-4
 
-Summa artiklar: 2.207 kr
+Summa artiklar: 3.346 kr
 
 # Hobbyking
 * servo https://hobbyking.com/en_us/turnigy-1250tg-digital-1-10-scale-touring-car-buggy-steering-servo-46g-7kg-0-06sec.html
