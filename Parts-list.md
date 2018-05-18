@@ -1,4 +1,9 @@
 # Shopping list Sweden
+TLDR; Har du ingen bil och behöver köpa allt kommer det kosta totalt 4381kr för billigaste sättet. Ska du handla allt från svensk handlare blir det 6358kr
+
+## Rullande chassie
+* Bilen med allt som klassas som rullande chassie. 800kr
+
 ## Nettorc.se
 * Kaross https://nettorc.com/sv/p/02bee1d7aeb245439aeca55a015f19d9/Kaross-X116-F1-1 
 * Däck fram https://nettorc.com/sv/p/72389f9d9242463f93caa7d200ba9673/Ride-F1-Front-Rubber-Slick-Tires-GR-Compound-61mm-Preglued-Asphalt
